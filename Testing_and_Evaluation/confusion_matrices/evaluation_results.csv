@@ -1,0 +1,4 @@
+Model,Test_Records,Accuracy_Percent,Evaluation_Script,Status
+Cyberbullying Detection,3410,91.55,evaluate_cyberbullying.py,Evaluated
+Combined SMS Spam Detection,1142,98.16,evaluate_combined_sms.py,Evaluated
+Email Spam Detection,574,98.78,evaluate_email_spam.py,Evaluated
